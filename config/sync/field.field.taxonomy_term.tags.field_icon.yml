@@ -1,0 +1,31 @@
+uuid: 466f656b-f080-480b-aee2-d922125a5032
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.taxonomy_term.field_icon
+    - taxonomy.vocabulary.tags
+  module:
+    - ui_icons_field
+id: taxonomy_term.tags.field_icon
+field_name: field_icon
+entity_type: taxonomy_term
+bundle: tags
+label: Icon
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_icon_pack:
+    custom_svg: custom_svg
+    core: core
+    claro: claro
+    navigation: navigation
+    olivero: olivero
+    starterkit: starterkit
+    flowbite_sld: flowbite_sld
+    flowbite_out: flowbite_out
+    material: material
+field_type: ui_icon

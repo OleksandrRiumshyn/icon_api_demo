@@ -1,0 +1,15 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * @file
+ * Provides a hook implementation.
+ */
+
+/**
+ * Implements hook_page_attachments().
+ */
+function ui_icons_material_page_attachments(array &$attachments): void {
+  $attachments['#attached']['library'][] = 'ui_icons_material/material_icons';
+}

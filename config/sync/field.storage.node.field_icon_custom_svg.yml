@@ -1,0 +1,19 @@
+uuid: 761102c0-b74a-4ff0-89de-f25b91bc970f
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - ui_icons_field
+id: node.field_icon_custom_svg
+field_name: field_icon_custom_svg
+entity_type: node
+type: ui_icon
+settings: {  }
+module: ui_icons_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

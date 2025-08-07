@@ -1,0 +1,19 @@
+uuid: 2d9bef00-9734-4bb9-a64c-6dd619c3ee5e
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - ui_icons_field
+id: node.field_icon_internal_mixed
+field_name: field_icon_internal_mixed
+entity_type: node
+type: ui_icon
+settings: {  }
+module: ui_icons_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

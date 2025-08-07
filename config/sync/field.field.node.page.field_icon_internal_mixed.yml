@@ -1,0 +1,27 @@
+uuid: ebe580bf-ed37-4b97-bd56-d33e1d3ceba4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_icon_internal_mixed
+    - node.type.page
+  module:
+    - ui_icons_field
+id: node.page.field_icon_internal_mixed
+field_name: field_icon_internal_mixed
+entity_type: node
+bundle: page
+label: 'Icon: Internal Mixed'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_icon_pack:
+    core: core
+    claro: claro
+    navigation: navigation
+    olivero: olivero
+    starterkit: starterkit
+field_type: ui_icon

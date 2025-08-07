@@ -1,0 +1,19 @@
+uuid: e4ef5b63-6c5b-4b63-a73d-5316b83dd991
+langcode: en
+status: true
+dependencies:
+  module:
+    - taxonomy
+    - ui_icons_field
+id: taxonomy_term.field_icon
+field_name: field_icon
+entity_type: taxonomy_term
+type: ui_icon
+settings: {  }
+module: ui_icons_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

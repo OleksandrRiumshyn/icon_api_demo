@@ -1,0 +1,23 @@
+uuid: e9004ec9-7e9a-43e7-8b72-5100b7c9aa1f
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_icon_font
+    - node.type.page
+  module:
+    - ui_icons_field
+id: node.page.field_icon_font
+field_name: field_icon_font
+entity_type: node
+bundle: page
+label: 'Icon: Font'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_icon_pack:
+    material: material
+field_type: ui_icon

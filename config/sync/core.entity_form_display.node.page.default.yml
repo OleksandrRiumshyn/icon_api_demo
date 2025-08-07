@@ -1,0 +1,156 @@
+uuid: 6dc0552f-f354-4394-a622-23b7b03ba5d1
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.page.body
+    - field.field.node.page.field_icon_custom_svg
+    - field.field.node.page.field_icon_flowbite_svg
+    - field.field.node.page.field_icon_font
+    - field.field.node.page.field_icon_internal_mixed
+    - field.field.node.page.field_link
+    - node.type.page
+  module:
+    - path
+    - text
+    - ui_icons_field
+    - ui_icons_field_link_attributes
+_core:
+  default_config_hash: SfpLhPExzvR0MgFp0Wp7CrmgEnhcqQ-fXIWFhbf4ue0
+id: node.page.default
+targetEntityType: node
+bundle: page
+mode: default
+content:
+  body:
+    type: text_textarea_with_summary
+    weight: 31
+    region: content
+    settings:
+      rows: 9
+      summary_rows: 3
+      placeholder: ''
+      show_summary: false
+    third_party_settings: {  }
+  created:
+    type: datetime_timestamp
+    weight: 10
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  field_icon_custom_svg:
+    type: icon_widget
+    weight: 121
+    region: content
+    settings:
+      icon_selector: icon_autocomplete
+      result_format: list
+      max_result: 24
+    third_party_settings: {  }
+  field_icon_flowbite_svg:
+    type: icon_widget
+    weight: 125
+    region: content
+    settings:
+      icon_selector: icon_autocomplete
+      result_format: list
+      max_result: 24
+    third_party_settings: {  }
+  field_icon_font:
+    type: icon_widget
+    weight: 124
+    region: content
+    settings:
+      icon_selector: icon_autocomplete
+      result_format: list
+      max_result: 24
+    third_party_settings: {  }
+  field_icon_internal_mixed:
+    type: icon_widget
+    weight: 122
+    region: content
+    settings:
+      icon_selector: icon_autocomplete
+      result_format: list
+      max_result: 24
+    third_party_settings: {  }
+  field_link:
+    type: icon_link_attributes_widget
+    weight: 126
+    region: content
+    settings:
+      placeholder_url: ''
+      placeholder_title: ''
+      allowed_icon_pack:
+        custom_svg: '0'
+        core: '0'
+        claro: '0'
+        navigation: '0'
+        olivero: '0'
+        starterkit: '0'
+        flowbite_sld: '0'
+        flowbite_out: '0'
+        material: '0'
+      show_settings: false
+      icon_required: true
+      icon_position: true
+      icon_selector: icon_autocomplete
+      result_format: list
+      max_result: 24
+      enabled_attributes:
+        target: true
+        rel: true
+        class: true
+        id: false
+        name: false
+        accesskey: false
+        aria-label: false
+        title: false
+      widget_default_open: expandIfValuesSet
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 30
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  promote:
+    type: boolean_checkbox
+    weight: 15
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 120
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  sticky:
+    type: boolean_checkbox
+    weight: 16
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+  title:
+    type: string_textfield
+    weight: -5
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  uid:
+    type: entity_reference_autocomplete
+    weight: 5
+    region: content
+    settings:
+      match_operator: CONTAINS
+      match_limit: 10
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+hidden: {  }

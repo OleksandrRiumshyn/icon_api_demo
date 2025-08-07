@@ -1,0 +1,7 @@
+name: "UI Icons Custom SVG"
+type: module
+description: "Custom SVG icons pack for demonstration purposes."
+package: User interface Icon packs
+core_version_requirement: ^10.3 || ^11
+dependencies:
+  - ui_icons:ui_icons

@@ -1,0 +1,47 @@
+uuid: c4d85864-854c-4187-a554-68193b972aa4
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.taxonomy_term.tags.field_icon
+    - taxonomy.vocabulary.tags
+  module:
+    - path
+    - ui_icons_field
+id: taxonomy_term.tags.default
+targetEntityType: taxonomy_term
+bundle: tags
+mode: default
+content:
+  field_icon:
+    type: icon_widget
+    weight: 1
+    region: content
+    settings:
+      icon_selector: icon_picker
+      result_format: list
+      max_result: 50
+    third_party_settings: {  }
+  name:
+    type: string_textfield
+    weight: 0
+    region: content
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+  path:
+    type: path
+    weight: 2
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+  status:
+    type: boolean_checkbox
+    weight: 3
+    region: content
+    settings:
+      display_label: true
+    third_party_settings: {  }
+hidden:
+  description: true

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+
+fin project rm -f
+fin project start
+fin composer install
+fin drush site:install --existing-config --account-name=admin --account-pass=password -y
+
+echo "DONE!"
+echo "Open http://${VIRTUAL_HOST} in your browser to verify the setup."

@@ -1,0 +1,23 @@
+uuid: 15b7596a-3940-4033-981b-f3e80d4bd86c
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_icon_custom_svg
+    - node.type.page
+  module:
+    - ui_icons_field
+id: node.page.field_icon_custom_svg
+field_name: field_icon_custom_svg
+entity_type: node
+bundle: page
+label: 'Icon: Custom SVG'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  allowed_icon_pack:
+    custom_svg: custom_svg
+field_type: ui_icon

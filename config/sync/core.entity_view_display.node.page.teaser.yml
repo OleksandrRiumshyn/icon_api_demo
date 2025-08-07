@@ -1,0 +1,40 @@
+uuid: a8e50da2-434f-4a53-8a92-1a0579d98613
+langcode: en
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.page.body
+    - field.field.node.page.field_icon_custom_svg
+    - field.field.node.page.field_icon_flowbite_svg
+    - field.field.node.page.field_icon_font
+    - field.field.node.page.field_icon_internal_mixed
+    - field.field.node.page.field_link
+    - node.type.page
+  module:
+    - text
+    - user
+_core:
+  default_config_hash: 8BgdRtLbtQ0F__o0FHSH0Mx5fvXOra9tfT1GmNKbRYw
+id: node.page.teaser
+targetEntityType: node
+bundle: page
+mode: teaser
+content:
+  body:
+    type: text_summary_or_trimmed
+    label: hidden
+    settings:
+      trim_length: 600
+    third_party_settings: {  }
+    weight: 100
+    region: content
+  links:
+    weight: 101
+    region: content
+hidden:
+  field_icon_custom_svg: true
+  field_icon_flowbite_svg: true
+  field_icon_font: true
+  field_icon_internal_mixed: true
+  field_link: true
