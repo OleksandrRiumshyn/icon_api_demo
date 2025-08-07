@@ -56,10 +56,11 @@ For developers, you can reference icons in your Twig templates using:
 
 This project includes the following custom modules:
 
-- **UI Icons** - A base module for icon management
+- **UI Icons** - A base [module](https://www.drupal.org/project/ui_icons) for icon management
 - **UI Icons Material** - Provides [Material Symbols](https://fonts.google.com/icons) icons
 - **UI Icons Flowbite** - Provides [Flowbite](https://flowbite.com/icons/) icons
 - **UI Icons Drupal** - Provides Drupal's built-in icons
 - **UI Icons Custom SVG** - Allows using custom SVG icons
 
 Each icon provider module has its own installation requirements. Check the README.md file in each module's directory for specific instructions on setting up the icon libraries.
+More examples can be found here [here](https://gitlab.com/ui-icons/ui-icons-example/-/tree/main?ref_type=heads)
